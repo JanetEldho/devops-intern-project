@@ -104,20 +104,22 @@ Flask Application
 
 ---
 
-## Screenshots
+## Deployment Evidence
 
-### Application UI
-(Add screenshot here)
+### 1. AWS EC2 Instance
+![AWS EC2 Instance](Screenshot/ec2.jpeg)
 
-### GitHub Actions CI/CD Pipeline
-(Add screenshot here)
+### 2. Docker Container
+![Flask Application Running in Docker](Screenshot/api.jpeg)
 
-### AWS EC2 Deployment
-(Add screenshot here)
+### 3. GitHub Actions Pipeline
+![GitHub Actions Pipeline](Screenshot/pipeline.jpeg)
 
-### Nginx Reverse Proxy Setup
-(Add screenshot here)
+### 4. GitHub Repository
+![Project Repository](Screenshot/repo.jpeg)
 
+### 5. Remote Server Management
+![MobaXterm SSH Session](Screenshot/mobaxterm.jpeg)
 ---
 
 ## Repository Structure
